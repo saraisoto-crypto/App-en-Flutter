@@ -1,0 +1,9 @@
+node_modules/
+api/data/products.json
+api/data/*.tmp
+*.log
+.DS_Store
+Thumbs.db
+~$*.docx
+api/data/users.json
+api/data/uploads/

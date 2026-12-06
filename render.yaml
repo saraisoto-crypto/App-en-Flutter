@@ -1,0 +1,9 @@
+services:
+  - type: web
+    name: vitrina-api
+    runtime: node
+    rootDir: api
+    buildCommand: npm install
+    startCommand: npm start
+    plan: free
+    healthCheckPath: /api/health
