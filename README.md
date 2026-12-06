@@ -51,11 +51,25 @@ Con ella puedes **crear, listar, ver, editar y eliminar** productos con **fotos 
 └──────────────────────┘                     └────────────────────────┘
 ```
 
-| Carpeta | Contenido |
+| Carpeta / archivo | Contenido |
 |---|---|
+| `lib/` | **Código de la app Flutter** (pantallas, modelos, servicio de la API y widgets) |
+| `pubspec.yaml` | Dependencias del proyecto Flutter |
+| `android/` | Proyecto Android de Flutter |
+| `assets/` | Fotos de fondo y tipografías |
+| `test/` | Pruebas de la app |
 | `api/` | API REST en Node.js + Express (datos en `data/*.json`, fotos en `public/images` y `data/uploads`) |
-| `app/` | App Flutter (Android) |
 | `docs/capturas/` | Capturas de pantalla |
+
+```
+lib/
+├── main.dart                  # Punto de entrada, tema y navegación
+├── theme.dart                 # Colores, tipografías y estilos
+├── models/product.dart        # Modelos: Producto, Usuario, Estadísticas
+├── services/api_service.dart  # Conexión con la API (http + token JWT)
+├── screens/                   # Login, registro, catálogo, detalle, formulario, resumen, favoritos, perfil
+└── widgets/                   # Tarjeta de producto, componentes comunes, selector de servidor
+```
 
 ## Endpoints de la API
 
@@ -95,10 +109,9 @@ npm start        # http://localhost:3000
 npm test         # 18 pruebas automáticas
 ```
 
-### 2. App Flutter
+### 2. App Flutter (desde la raíz del repositorio)
 
 ```bash
-cd app
 flutter pub get
 flutter run
 ```

@@ -1,9 +1,38 @@
+# --- API (Node.js) ---
 node_modules/
 api/data/products.json
+api/data/users.json
+api/data/uploads/
 api/data/*.tmp
+
+# --- Flutter / Dart ---
+.dart_tool/
+.flutter-plugins-dependencies
+.pub-cache/
+.pub/
+/build/
+/coverage/
+.widget_preview/
+app.*.symbols
+app.*.map.json
+migrate_working_dir/
+
+# Android Studio
+/android/app/debug
+/android/app/profile
+/android/app/release
+
+# IDE
+*.iml
+*.ipr
+*.iws
+.idea/
+
+# Varios
+*.class
 *.log
+*.pyc
+*.swp
 .DS_Store
 Thumbs.db
 ~$*.docx
-api/data/users.json
-api/data/uploads/
